@@ -109,7 +109,7 @@ resource "aws_instance" "web_server" {
               yum install -y httpd
               systemctl start httpd
               systemctl enable httpd
-              echo "<h1>Hello from your automated Terraform Web Server!</h1>" > /var/www/html/index.html
+              echo "<h1>Successfully launched via GitHub Actions CI/CD!</h1>" > /var/www/html/index.html
               EOF
 
   # Ensure Terraform replaces the instance if the user_data changes
